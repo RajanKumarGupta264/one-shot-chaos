@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">One Shot Chaos</string>
+    <string name="tagline">Think Smart. Aim Once. Create Chaos.</string>
+    <string name="action_play">PLAY</string>
+    <string name="action_world_map">CAMPAIGN MAP</string>
+    <string name="action_modes">MODES</string>
+    <string name="action_agents">AGENTS</string>
+    <string name="action_profile">PROFILE</string>
+    <string name="action_settings">SETTINGS</string>
+    <string name="action_daily">DAILY</string>
+    <string name="action_retry">RETRY</string>
+    <string name="action_next_level">NEXT LEVEL</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_pause">PAUSE</string>
+    <string name="action_hint">HINT</string>
+    <string name="action_back">Back</string>
+    <string name="label_level_format">LEVEL %1$d</string>
+    <string name="label_world_format">WORLD %1$d</string>
+    <string name="label_shots_left">SHOTS</string>
+    <string name="label_robots_left">TARGETS</string>
+    <string name="label_victory">MISSION COMPLETE</string>
+    <string name="label_defeat">OUT OF AMMO</string>
+    <string name="label_rescue_failed">HOSTAGE HIT!</string>
+    <string name="label_time_up">TIME EXPIRED!</string>
+    <string name="label_cancel_aim">DRAG HERE TO CANCEL</string>
+</resources>
